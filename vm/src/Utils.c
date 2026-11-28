@@ -91,17 +91,7 @@ stack_entry_t vm_tuple(vm_t* vm, uint16_t typeid, stack_value_t* members) {
     };
 }
 
-/////////////
-
-stack_entry_t vm_calltup(vm_t* vm, uint16_t tupid, stack_value_t* values, stack_entry_t func) {
-    stack_entry_t input = vm_tuple(vm, tupid, values);
-    gc_empty_temp(&vm->gc);
-
-    return vm_call(vm, input, func);
-}
-
-/////////////
-
+// assumes the function has 1 argument, can be modified to support more
 stack_entry_t vm_call(vm_t* vm, stack_entry_t input, stack_entry_t func) {
     if(vm->types[func.typeid].prim != TYPE_FUNC) {
         vm_panic(vm, "[ VM ] Cannot call such entry");
