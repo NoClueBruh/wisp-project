@@ -227,9 +227,6 @@ The following are operators but it feels right to write them here.
 
 // inserts an element at the start of the list
   <new_head> -> lst
-
-// creates a new list with a new element as the last (causes a bunch of allocations!)
-   lst <- <new_last>
 ```
 
 > [!NOTE]
