@@ -528,7 +528,7 @@ const main = printf("I got these (%d, %d, %d)\n", v0, v1, v2);
 
 This language was made in 2 months as a passion project.
 
-Realistically speaking, barely anyone will see this or even use this!
+Realistically speaking, barely anyone will use or even see this!
 
 If anyone decides to play with this, make sure to look at the examples at `/compiler/examples`.
 
